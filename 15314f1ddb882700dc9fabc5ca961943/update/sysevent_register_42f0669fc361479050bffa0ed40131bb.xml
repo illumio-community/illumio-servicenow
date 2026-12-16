@@ -5,6 +5,7 @@
         <description>Triggers a full discovery after sync completion to refresh workload state</description>
         <event_name>x_illu2_illumio.post_sync_discovery</event_name>
         <fired_by>Business rule: Illumio Trigger Post Sync Discovery</fired_by>
+        <preserve_null_parm1>false</preserve_null_parm1>
         <priority>100</priority>
         <queue/>
         <suffix>post_sync_discovery</suffix>
