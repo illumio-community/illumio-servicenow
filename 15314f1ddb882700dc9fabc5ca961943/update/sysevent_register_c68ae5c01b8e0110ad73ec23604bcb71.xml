@@ -5,6 +5,7 @@
         <description>To start the mapping and discovery process</description>
         <event_name>x_illu2_illumio.start_discovery_and_mapp</event_name>
         <fired_by>Illumio Start Discovery and Mapping</fired_by>
+        <preserve_null_parm1>false</preserve_null_parm1>
         <priority/>
         <queue/>
         <suffix>start_discovery_and_mapping_process</suffix>

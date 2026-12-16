@@ -2,7 +2,9 @@
     <sys_index action="INSERT_OR_UPDATE">
         <access_method>btree</access_method>
         <col_name_string>hostname_part,illumio_pce_configuration</col_name_string>
-        <index_col_name>d3c82b85477f0f108ab8cc02d16d435a,550fccd2475683508ab8cc02d16d43b3</index_col_name>
+        <index_col_name>d3c82b85477f0f108ab8cc02d16d435a,550fccd2475683508ab8cc02d16d43b3<sys_dictionary element="hostname_part" name="x_illu2_illumio_illumio_pce_workload">d3c82b85477f0f108ab8cc02d16d435a</sys_dictionary>
+            <sys_dictionary element="illumio_pce_configuration" name="x_illu2_illumio_illumio_pce_workload">550fccd2475683508ab8cc02d16d43b3</sys_dictionary>
+        </index_col_name>
         <logical_table_name>x_illu2_illumio_illumio_pce_workload</logical_table_name>
         <sys_class_name>sys_index</sys_class_name>
         <sys_created_by>system</sys_created_by>

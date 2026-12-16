@@ -5,6 +5,7 @@
         <description/>
         <event_name>x_illu2_illumio.start_preview</event_name>
         <fired_by>"Export Matching Workloads" on Sync Filter Form</fired_by>
+        <preserve_null_parm1>false</preserve_null_parm1>
         <priority>100</priority>
         <queue/>
         <suffix>start_preview</suffix>

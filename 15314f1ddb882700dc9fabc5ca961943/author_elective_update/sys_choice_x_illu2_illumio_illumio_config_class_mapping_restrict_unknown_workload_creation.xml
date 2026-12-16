@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-09-16 16:14:37</sys_created_on>
+            <sys_id>ec52674347278f108ab8cc02d16d43a1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>restrict_unknown_workload_creation</sys_name>
             <sys_package display_value="Illumio" source="x_illu2_illumio">15314f1ddb882700dc9fabc5ca961943</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-09-16 16:14:37</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>2262278347278f108ab8cc02d16d4388</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-16 16:14:37</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-09-16 16:14:38</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>2262278347278f108ab8cc02d16d4389</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-16 16:14:38</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-09-16 16:14:38</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>2262278347278f108ab8cc02d16d438a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-09-16 16:14:38</sys_updated_on>
