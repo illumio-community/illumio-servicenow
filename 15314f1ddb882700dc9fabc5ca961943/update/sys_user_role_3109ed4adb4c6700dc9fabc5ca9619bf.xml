@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>The normal user of Illumio app</description>
         <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
         <federated_id>vCqNb4UZLYEcwxVHwH2+Js5JKc3HhDc9JpqSKGAFLcw=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>

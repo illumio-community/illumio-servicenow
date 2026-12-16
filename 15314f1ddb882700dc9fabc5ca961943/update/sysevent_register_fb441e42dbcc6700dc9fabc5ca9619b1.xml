@@ -5,6 +5,7 @@
         <description>Fired from business rule after specified time to poll async job status</description>
         <event_name>x_illu2_illumio.illumio_poll_async_statu</event_name>
         <fired_by>Illumio Poll PCE Async Job Status</fired_by>
+        <preserve_null_parm1>false</preserve_null_parm1>
         <priority/>
         <queue/>
         <suffix>illumio_poll_async_status</suffix>

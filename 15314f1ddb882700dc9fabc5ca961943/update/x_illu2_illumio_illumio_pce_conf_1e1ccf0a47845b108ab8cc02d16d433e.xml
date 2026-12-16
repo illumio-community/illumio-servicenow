@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_illu2_illumio_illumio_pce_conf">
+    <x_illu2_illumio_illumio_pce_conf action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <application/>
+        <auto_synchronization>false</auto_synchronization>
+        <business_calendar/>
+        <cancel_job_on_limit_exceed>false</cancel_job_on_limit_exceed>
+        <condition/>
+        <conditional>false</conditional>
+        <create_unmanaged_workloads_on_pce_from_cmdb_records>false</create_unmanaged_workloads_on_pce_from_cmdb_records>
+        <critical_label_group_application/>
+        <critical_label_group_environment/>
+        <critical_label_group_location/>
+        <critical_label_group_role/>
+        <enable_proxy_between_pce_and_mid_server>false</enable_proxy_between_pce_and_mid_server>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <environment/>
+        <host_name/>
+        <http_retry_count>5</http_retry_count>
+        <http_retry_interval_increment>30</http_retry_interval_increment>
+        <http_retry_interval_max>300</http_retry_interval_max>
+        <ip_address>ip_address</ip_address>
+        <limits_on_workloads_and_labels_changes_per_sync>false</limits_on_workloads_and_labels_changes_per_sync>
+        <location/>
+        <max_drift/>
+        <mid_server display_value="pdimidserver">bed2b7a0337f43101d8a76273e5c7be3</mid_server>
+        <name>Demo Test 23</name>
+        <new_label_creation_limit/>
+        <new_workloads_to_create_at_a_time>0</new_workloads_to_create_at_a_time>
+        <number_of_workloads_to_be_created_from_servicenow/>
+        <offset/>
+        <offset_type>0</offset_type>
+        <organization_id>1</organization_id>
+        <pce_url>https://demotest23.ilabs.io:8443</pce_url>
+        <repeat_every/>
+        <role/>
+        <run_as display_value="Koushik Choudhury">4c0fd35747d676508ab8cc02d16d43ba</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period>1970-01-01 00:03:00</run_period>
+        <run_start>2026-10-22 05:23:01</run_start>
+        <run_time>1970-01-01 08:01:00</run_time>
+        <run_type>once</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[var startDiscovery = new x_illu2_illumio.IllumioStartDiscovery(); startDiscovery.process(current.getUniqueValue());]]></script>
+        <secret_key>﷞﷟﷒c03b5d63470aa6108ab8cc02d16d439a﷬﷔1﷬﷭u7wZpjvimiBaPCPL0f5lwg==ZEnyTuHPKBffCqfBDUyHBjKT2ehEoqSYgaICqguLnAR3nqzFKWYFpGazozuSUfdidBlAUBwQIL7TpIpCneN4mD40DFZ2qQCW01ZfgSAgbmk=﷮﷯</secret_key>
+        <servicenow_source_table/>
+        <set_limit_on_new_label_creation>false</set_limit_on_new_label_creation>
+        <set_limit_on_workload_deletion>false</set_limit_on_workload_deletion>
+        <set_limit_on_workload_label_modifications>false</set_limit_on_workload_label_modifications>
+        <sys_class_name>x_illu2_illumio_illumio_pce_conf</sys_class_name>
+        <sys_created_by>koushik.choudhury</sys_created_by>
+        <sys_created_on>2026-10-22 05:23:28</sys_created_on>
+        <sys_id>1e1ccf0a47845b108ab8cc02d16d433e</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>Demo Test 23</sys_name>
+        <sys_package display_value="Illumio" source="x_illu2_illumio">15314f1ddb882700dc9fabc5ca961943</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Illumio">15314f1ddb882700dc9fabc5ca961943</sys_scope>
+        <sys_update_name>x_illu2_illumio_illumio_pce_conf_1e1ccf0a47845b108ab8cc02d16d433e</sys_update_name>
+        <sys_updated_by>neeraj.balodi</sys_updated_by>
+        <sys_updated_on>2026-12-15 05:37:52</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+        <username>﷞﷟﷒c03b5d63470aa6108ab8cc02d16d439a﷬﷔1﷬﷭dPOm_XIeA63BuQB-KjTCSw==N_iQl4LsfdkBaRFfa3LgKA48UjcfWn7yalAVpamr67xF2-TGdA==﷮﷯</username>
+        <workload_deletion_limit/>
+        <workload_label_modifications_limit/>
+    </x_illu2_illumio_illumio_pce_conf>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>application/gzip</content_type>
+        <encryption_context/>
+        <file_name>DELETION-PREVIEW-Demo_Test_23_2026-12-14-11-57-04-UTC.csv.gz</file_name>
+        <hash>2063aa507830dd468a3bb79d7188d94af5f858b18c7f3593bd01d6734ba8742a</hash>
+        <image_height/>
+        <image_width/>
+        <size_bytes>448</size_bytes>
+        <size_compressed>471</size_compressed>
+        <state>available</state>
+        <sys_created_by>koushik-midserver-user</sys_created_by>
+        <sys_created_on>2026-12-14 11:57:11</sys_created_on>
+        <sys_id>c192651b47451b108ab8cc02d16d4391</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:57:12</sys_updated_on>
+        <table_name>x_illu2_illumio_illumio_pce_conf</table_name>
+        <table_sys_id>1e1ccf0a47845b108ab8cc02d16d433e</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="DELETION-PREVIEW-Demo_Test_23_2026-12-14-11-57-04-UTC.csv.gz" sys_id="c192651b47451b108ab8cc02d16d4391">c192651b47451b108ab8cc02d16d4391</sys_attachment>
+        <sys_created_by>koushik-midserver-user</sys_created_by>
+        <sys_created_on>2026-12-14 11:57:11</sys_created_on>
+        <sys_id>4592651b47451b108ab8cc02d16d4391</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>AcABP/4fiwgAAAAAAAD/ldFLbtswEAbgvQHfQQcgbXL4kGQvA/SxKGoUaOudwMcwESKRgSjVzdm66JF6hdJC0naTAllywJnhx//Xj5/5MXe9J3cpz9GMSHJaJofdbOyA5D6mS+zm1D04JC7FMPRuzqScukua7odkfHc3YSAZp2+9w3K9c6O3ZSLGuQ89TmQwFoe83XilQXNuZS0Vt5w1xjbOMfBceykCkhszUU7Wdtd314mle4mjieYWPeFkn6bbvOf759V5b8ApFayhvEFFJRpJWwWKcqscBieY9kC0Ky9oW+HKdgBQjFnLQNW1QtfUAsjNp8NJVmdM8Vh9/HJQO6js0g++EnXLjpVL48My44Efq5QPX/vo0yVX51MhcQ3mRRJjKwleR+LWgVJeUGukKSQuqGGyoa0BgeWfLEJdSGWbL8i/pCBkkMJDCLxpV9I1gWWs5IqCnd4x9Y9Grpp3p/3n83bTqv9BuFsh8nUQ60QLYCVlhnsqAYEaJy29FlVTFtbMk8brlmv0fyDcW8vBet0IFDpcIW8xLn3E93HGofre6OqNGfvhUVcfki+V5ik09hQa8Fa9FBowxrab3y/cwET2AgAA1bX3xsABAAA=</data>
+        <length>616</length>
+        <position>1</position>
+        <sys_attachment display_value="DELETION-PREVIEW-Demo_Test_23_2026-12-14-11-57-04-UTC.csv.gz" sys_id="c192651b47451b108ab8cc02d16d4391">c192651b47451b108ab8cc02d16d4391</sys_attachment>
+        <sys_created_by>koushik-midserver-user</sys_created_by>
+        <sys_created_on>2026-12-14 11:57:11</sys_created_on>
+        <sys_id>4992651b47451b108ab8cc02d16d4391</sys_id>
+    </sys_attachment_doc>
+</record_update>

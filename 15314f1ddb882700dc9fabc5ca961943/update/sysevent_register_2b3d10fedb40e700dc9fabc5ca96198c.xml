@@ -5,6 +5,7 @@
         <description>To stop a running job that is running from last 30 minutes. The job must have some issue.</description>
         <event_name>x_illu2_illumio.invalidate_running_job</event_name>
         <fired_by>Illumio Invalidate Running Job</fired_by>
+        <preserve_null_parm1>false</preserve_null_parm1>
         <priority/>
         <queue/>
         <suffix>invalidate_running_job</suffix>

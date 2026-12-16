@@ -5,6 +5,7 @@
         <description/>
         <event_name>x_illu2_illumio.start_filter_mode_previe</event_name>
         <fired_by/>
+        <preserve_null_parm1>false</preserve_null_parm1>
         <priority>100</priority>
         <queue/>
         <suffix>start_filter_mode_preview</suffix>
